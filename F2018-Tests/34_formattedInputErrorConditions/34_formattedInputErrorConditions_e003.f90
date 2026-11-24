@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %flang %s -o %t > %t.log 2>&1 || cp /bin/false %t %}
 ! RUN: %if flang %{ bash -c '%t > %t.out 2> %t.err; echo "status=$?" > %t.st' %}
 ! RUN: %if flang %{ FileCheck --implicit-check-not=not_detected %s < %t.out %}

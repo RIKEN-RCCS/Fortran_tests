@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %not %flang -c %s -o %t.o 2>&1 | FileCheck --check-prefix=FLANG %s %}
 ! RUN: %if gfortran %{ %not %gfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=GFORT %s %}
 ! RUN: %if nvfortran %{ %not %nvfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=NVFORT --implicit-check-not='reduce, has not been explicitly declared' --implicit-check-not='Keyword form of argument illegal' %s %}
@@ -20,7 +22,7 @@ contains
     add = a + b
   end function add
 end program reduce_c003
-! FLANG: c003.f90:12:{{[0-9]+}}: error: Actual argument for 'identity=' has bad type
-! GFORT: c003.f90:12:{{[0-9]+}}:
+! FLANG: c003.f90:14:{{[0-9]+}}: error: Actual argument for 'identity=' has bad type
+! GFORT: c003.f90:14:{{[0-9]+}}:
 ! GFORT: Error: The IDENTITY argument at {{.*}} must be a scalar with the same type as ARRAY
-! NVFORT: {{.*}}c003.f90: 12)
+! NVFORT: {{.*}}c003.f90: 14)

@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <stdio.h>
 #include <string.h>
 #include <ISO_Fortran_binding.h>

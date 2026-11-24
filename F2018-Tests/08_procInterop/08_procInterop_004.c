@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <stdio.h>
 
 void c_show_scalar(void *x, int kind) {

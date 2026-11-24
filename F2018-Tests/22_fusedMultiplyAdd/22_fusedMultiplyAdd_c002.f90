@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %not %flang -c %s -o %t.o 2>&1 | FileCheck --check-prefix=FLANG --implicit-check-not='not found in module' %s %}
 ! RUN: %if gfortran %{ %not %gfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=GFORT --implicit-check-not='not found in module' %s %}
 ! RUN: %if nvfortran %{ %not %nvfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=NVFORT --implicit-check-not='Illegal use of symbol' %s %}
@@ -23,4 +25,4 @@ program fusedMultiplyAdd_c002
 end program fusedMultiplyAdd_c002
 ! FLANG: Actual argument for 'f3=' has bad type or kind 'REAL(8)'
 ! GFORT: no specific function for the generic {{.*}}ieee_fma
-! NVFORT: Could not resolve generic procedure 'ieee_fma' {{.*}}c002.f90: 17)
+! NVFORT: Could not resolve generic procedure 'ieee_fma' {{.*}}c002.f90: 19)

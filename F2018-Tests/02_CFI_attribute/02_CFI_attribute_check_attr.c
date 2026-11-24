@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 /* Companion for No.2 001-003, 006-008 (F2018 18.5 / N2161 2.2, the CFI_attribute_* macros).
  *
  * check_attr() reports whether the "attribute" member of a descriptor a

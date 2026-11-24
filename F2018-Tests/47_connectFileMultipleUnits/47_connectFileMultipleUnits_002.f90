@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %flang %s -o %t && rm -rf %t.d && mkdir -p %t.d && cd %t.d && %t | FileCheck %s %}
 ! RUN: %if gfortran %{ %gfortran %s -o %t && rm -rf %t.d && mkdir -p %t.d && cd %t.d && %t | FileCheck %s %}
 ! RUN: %if nvfortran %{ %nvfortran %s -o %t && rm -rf %t.d && mkdir -p %t.d && cd %t.d && %t | FileCheck %s %}

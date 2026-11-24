@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <stdio.h>
 
 void c_peek_first(void *p, int form) {

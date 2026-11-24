@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 /* Companion for No.2 005 (F2018 18.5, the CFI_attribute_* macros).
  *
  * CFI_attribute_t is a typedef name for a standard integer type

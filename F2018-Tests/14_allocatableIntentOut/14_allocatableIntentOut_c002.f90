@@ -1,6 +1,8 @@
-! RUN: %if flang %{ %not %flang -c %s -o %t.o 2>&1 | FileCheck --check-prefix=FLANG --implicit-check-not='_c002.f90:20:' %s %}
-! RUN: %if gfortran %{ %not %gfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=GFORT --implicit-check-not='_c002.f90:20:' %s %}
-! RUN: %if nvfortran %{ %nvfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=NVFORT --implicit-check-not='_c002.f90: 20)' %s %}
+! Copyright © RIKEN, Japan. All rights reserved.
+
+! RUN: %if flang %{ %not %flang -c %s -o %t.o 2>&1 | FileCheck --check-prefix=FLANG --implicit-check-not='_c002.f90:22:' %s %}
+! RUN: %if gfortran %{ %not %gfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=GFORT --implicit-check-not='_c002.f90:22:' %s %}
+! RUN: %if nvfortran %{ %nvfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=NVFORT --implicit-check-not='_c002.f90: 22)' %s %}
 
 ! SPEC: N2161 2.14 [S3]
 

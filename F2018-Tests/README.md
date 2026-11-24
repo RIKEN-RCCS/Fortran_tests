@@ -218,7 +218,7 @@ Exit Code: 1
 # executed command: <repository>/F2018-Tests/28_comparisons/Output/28_comparisons_005.f90.tmp
 # executed command: FileCheck <repository>/F2018-Tests/28_comparisons/28_comparisons_005.f90
 # .---command stderr------------
-# | <repository>/F2018-Tests/28_comparisons/28_comparisons_005.f90:62:15: error: CHECK-NEXT: expected string not found in input
+# | <repository>/F2018-Tests/28_comparisons/28_comparisons_005.f90:64:15: error: CHECK-NEXT: expected string not found in input
 # | ! CHECK-NEXT: ge invalid=T
 # |               ^
 # | <stdin>:3:13: note: scanning from here
@@ -233,20 +233,24 @@ Exit Code: 1
 # |            1: nan_supported=T 
 # |            2: eq invalid=F 
 # |            3: ne invalid=F 
-# | next:62'0                {   search range start (exclusive)
-# | next:62'1                    error: no match found in search range
+# | next:64'0                {   search range start (exclusive)
+# | next:64'1                    error: no match found in search range
 # |            4: ge invalid=F 
-# | next:62'2     ?              possible intended match
+# | next:64'2     ?              possible intended match
 # |            5: gt invalid=F 
 # |            6: le invalid=F 
 # |            7: lt invalid=F 
-# | next:62'3                  } search range end (exclusive)
+# | next:64'3                  } search range end (exclusive)
 # | >>>>>>
 # `-----------------------------
 # error: command failed with exit status: 1
 ```
 
 The `# executed command:` lines are the commands that were run (compile, run, and check with FileCheck), and the `command stderr` box holds their output.
-In this example, FileCheck shows that the expected value is `ge invalid=T` (line 62 of the test) but the actual output is `ge invalid=F`.
+In this example, FileCheck shows that the expected value is `ge invalid=T` (line 64 of the test) but the actual output is `ge invalid=F`.
 After `Input was:` are all the lines printed by the test program.
 When compilation fails, the compiler diagnostics appear in the `command stderr` box.
+
+---
+
+Copyright © RIKEN, Japan. All rights reserved.

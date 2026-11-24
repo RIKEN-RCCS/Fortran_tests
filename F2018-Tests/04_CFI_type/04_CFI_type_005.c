@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 /* Companion for No.4 005 only: every CFI_type_* macro is defined as a
  * macro and expands to an integer constant expression. Constancy is
  * checked by using each macro as an enumerator initializer (a compile

@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Copyright © RIKEN, Japan. All rights reserved.
+
 # Wraps a Fortran compiler invocation so that generated .mod files go into a
 # private, per-invocation temporary directory instead of the current
 # directory. This prevents different test files in the same test directory

@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <stdio.h>
 
 void c_take(int *x) {

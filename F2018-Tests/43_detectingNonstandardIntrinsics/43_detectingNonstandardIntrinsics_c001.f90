@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %flang -std=f2018 -pedantic -c %s -o %t.o > %t.log 2>&1 || echo compile_failed >> %t.log %}
 ! RUN: %if flang %{ FileCheck --check-prefix=FLANG %s < %t.log %}
 ! RUN: %if gfortran %{ %gfortran -std=f2018 -c %s -o %t.o > %t.log 2>&1 || echo compile_failed >> %t.log %}

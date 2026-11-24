@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %flang -c %s -o %t.o > %t.log 2>&1 || true %}
 ! RUN: %if flang %{ FileCheck --check-prefix=FLANG --implicit-check-not='warning:' --implicit-check-not='error:' %s < %t.log %}
 ! RUN: %if gfortran %{ %gfortran -c %s -o %t.o > %t.log 2>&1 || true %}

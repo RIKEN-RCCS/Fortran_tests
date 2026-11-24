@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <stddef.h>
 #include <stdint.h>
 #include <stdio.h>

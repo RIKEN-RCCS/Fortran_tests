@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 /* Companion for No.3 (N2161 2.3, the type CFI_dim_t).
  *
  * CFI_dim_t is a C struct required to include at least three CFI_index_t

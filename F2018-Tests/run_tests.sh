@@ -1,4 +1,5 @@
 #!/bin/bash
+# Copyright © RIKEN, Japan. All rights reserved.
 
 ###############################################################################
 # Fortran Test Runner (F2018)

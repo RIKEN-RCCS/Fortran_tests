@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 /* Companion for No.4 (F2018 18.5.4 / N2161 2.4, the CFI_type_* macros).
  *
  * The raw integer value of a type code is processor dependent, and the

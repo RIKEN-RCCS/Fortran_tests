@@ -1,3 +1,5 @@
+! Copyright © RIKEN, Japan. All rights reserved.
+
 ! RUN: %if flang %{ %not %flang -c %s -o %t.o 2>&1 | FileCheck --check-prefix=FLANG %s %}
 ! RUN: %if gfortran %{ %not %gfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=GFORT %s %}
 ! RUN: %if nvfortran %{ %not %nvfortran -c %s -o %t.o 2>&1 | FileCheck --check-prefix=NVFORT --implicit-check-not='reduce, has not been explicitly declared' --implicit-check-not='Keyword form of argument illegal' %s %}
@@ -24,7 +26,7 @@ contains
     add = a + b
   end function add
 end program reduce_c001
-! FLANG: c001.f90:12:{{[0-9]+}}: error: OPERATION= argument of REDUCE() must be a pure function
-! GFORT: c001.f90:12:{{[0-9]+}}:
+! FLANG: c001.f90:14:{{[0-9]+}}: error: OPERATION= argument of REDUCE() must be a pure function
+! GFORT: c001.f90:14:{{[0-9]+}}:
 ! GFORT: Error: OPERATION argument at {{.*}} must be a PURE function
-! NVFORT: {{.*}}c001.f90: 12)
+! NVFORT: {{.*}}c001.f90: 14)

@@ -1,3 +1,5 @@
+/* Copyright © RIKEN, Japan. All rights reserved. */
+
 #include <ISO_Fortran_binding.h>
 
 static void use_it(CFI_cdesc_t *d) { (void) d; }

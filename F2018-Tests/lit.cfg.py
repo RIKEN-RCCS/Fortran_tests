@@ -1,3 +1,5 @@
+# Copyright © RIKEN, Japan. All rights reserved.
+
 # lit.cfg.py
 
 import os
